@@ -1,7 +1,7 @@
 # francescobianco (showcase)
-![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13%2023%3A30%3A03%20UTC-blue)
+![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--20%2014%3A05%3A52%20UTC-blue)
 ###  Miscellaneous :briefcase:
 * [francescobianco/.github](https://github.com/francescobianco/.github)  - 
 * [francescobianco/acc](https://github.com/francescobianco/acc)  - Allegro Code Craft
 * [francescobianco/acurl](https://github.com/francescobianco/acurl)  - Android cURL
-* [francescobianco/admin.lab.tp.it](https://github.com/francescobianco/admin.lab.tp.it)  - 
+* [francescobianco/adam0](https://github.com/francescobianco/adam0)  - 
